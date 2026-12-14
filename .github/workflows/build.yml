@@ -20,7 +20,7 @@ jobs:
             artifact: windows
           - platform: macos-latest
             artifact: macos
-          - platform: ubuntu-22.04
+          - platform: ubuntu-24.04
             artifact: linux
 
     runs-on: ${{ matrix.platform }}

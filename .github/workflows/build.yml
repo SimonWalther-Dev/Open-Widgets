@@ -56,6 +56,9 @@ jobs:
       - name: Install frontend dependencies
         run: npm install
 
+      - name: Generate platform app icons
+        run: npm run tauri -- icon src-tauri/icons/app-icon.svg
+
       - name: Build desktop app
         run: npm run tauri -- build
 
